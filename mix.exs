@@ -1,7 +1,7 @@
 defmodule TimelessMetricsDashboard.MixProject do
   use Mix.Project
 
-  @version "0.4.12"
+  @version "0.4.13"
   @source_url "https://github.com/TimelessMetrics/timeless_metrics_dashboard"
 
   def project do
