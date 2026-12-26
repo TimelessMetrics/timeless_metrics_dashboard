@@ -18,7 +18,7 @@
 
 > "I found it ironic that the first thing you do to time series data is squash the timestamp. That's how the name Timeless was born." --Mark Cotner
 
-Telemetry reporter and [LiveDashboard](https://github.com/phoenixframework/phoenix_live_dashboard) page plugin for [TimelessMetrics](https://github.com/awksedgreep/timeless_metrics).
+Telemetry reporter and [LiveDashboard](https://github.com/phoenixframework/phoenix_live_dashboard) page plugin for [TimelessMetrics](https://github.com/TimelessMetrics/timeless_metrics).
 
 Phoenix LiveDashboard ships real-time metrics that reset on every page load. TimelessMetricsDashboard bridges the gap: a telemetry reporter captures events into TimelessMetrics, and the dashboard page gives you persistent historical charts, alert visibility, backup controls, and compression stats.
 

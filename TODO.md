@@ -23,7 +23,7 @@
 ## Next Up
 
 ### Git & Repo
-- [ ] Push to github.com/awksedgreep/timeless_metrics_dashboard
+- [ ] Push to github.com/TimelessMetrics/timeless_metrics_dashboard
 - [ ] Add to timeless README as companion project
 
 ### Metrics Tab — Scale
