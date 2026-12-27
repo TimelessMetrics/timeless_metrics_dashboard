@@ -43,14 +43,14 @@ defmodule TimelessMetricsDashboard.MixProject do
       maintainers: ["Mark Cotner"],
       licenses: ["MIT"],
       links: %{"GitHub" => @source_url},
-      files: ~w(lib .formatter.exs mix.exs README.md)
+      files: ~w(lib .formatter.exs mix.exs README.md LICENSE)
     ]
   end
 
   defp docs do
     [
       main: "readme",
-      extras: ["README.md"] ++ Path.wildcard("docs/*.md")
+      extras: ["README.md", "LICENSE"] ++ Path.wildcard("docs/*.md")
     ]
   end
 end
